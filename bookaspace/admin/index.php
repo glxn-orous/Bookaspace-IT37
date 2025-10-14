@@ -1,8 +1,4 @@
-<?php
-require __DIR__ . '/auth.php';
-require_admin();
-require __DIR__ . '/../includes/header.php';
-?>
+<?php require __DIR__ . '/layout.php'; ?>
 <div class="d-flex justify-content-between align-items-center mb-3">
   <h2>Admin Dashboard</h2>
   <a class="btn btn-outline-secondary" href="/bookaspace/admin/auth.php?logout=1">Logout</a>
@@ -36,4 +32,8 @@ require __DIR__ . '/../includes/header.php';
     </div>
   </div>
 </div>
-<?php require __DIR__ . '/../includes/footer.php';
+  </main>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

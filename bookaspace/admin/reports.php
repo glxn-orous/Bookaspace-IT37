@@ -1,8 +1,8 @@
 <?php
 require __DIR__ . '/auth.php';
 require_admin();
-require __DIR__ . '/../includes/header.php';
 require __DIR__ . '/../includes/db.php';
+require __DIR__ . '/layout.php';
 
 $from = $_GET['from'] ?? date('Y-m-01');
 $to = $_GET['to'] ?? date('Y-m-t');
@@ -64,4 +64,4 @@ if ($csv) {
     <?php endforeach; ?>
   </tbody>
 </table>
-<?php require __DIR__ . '/../includes/footer.php';
+<?php echo '</main></div><script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script></body></html>';

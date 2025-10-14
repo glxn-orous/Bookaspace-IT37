@@ -17,6 +17,15 @@ $hours = ($date && $start && $end) ? hours_between($date, $start, $end) : 1;
 $total = $hours * (float)$room['price_per_hour'];
 $available = ($date && $start && $end) ? room_is_available($room['id'], $date, $start, $end) : true;
 ?>
+
+<div class="stepper d-flex justify-content-center gap-4 mb-4">
+  <div class="step done">1</div>
+  <div class="step active">2</div>
+  <div class="step">3</div>
+  <div class="step">4</div>
+  
+</div>
+
 <div class="row g-4">
   <div class="col-12 col-lg-8">
     <div class="card">

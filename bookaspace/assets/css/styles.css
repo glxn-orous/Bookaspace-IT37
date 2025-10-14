@@ -2,3 +2,9 @@ body{min-height:100vh}
 .hero{background:#f8f9fa;border-radius:.5rem;padding:2rem}
 .room-card img{object-fit:cover;height:160px}
 footer{position:relative}
+/* Stepper */
+.stepper .step{width:36px;height:36px;border-radius:50%;background:#ced4da;display:flex;align-items:center;justify-content:center;font-weight:600;color:#495057}
+.stepper .step.active{background:#0d6efd;color:#fff}
+.stepper .step.done{background:#6c757d;color:#fff}
+/* Feature cards */
+.feature-card .ratio{border-bottom:1px solid #dee2e6}
