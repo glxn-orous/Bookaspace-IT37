@@ -1,0 +1,4 @@
+body{min-height:100vh}
+.hero{background:#f8f9fa;border-radius:.5rem;padding:2rem}
+.room-card img{object-fit:cover;height:160px}
+footer{position:relative}
